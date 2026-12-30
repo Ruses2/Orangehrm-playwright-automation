@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # OrangeHRM Playwright Automation
 
 UI test automation for the public [OrangeHRM demo](https://opensource-demo.orangehrmlive.com)
@@ -48,3 +49,7 @@ npx playwright test -g "delete"      # run tests matching a title
 - **No hard-coded waits**: Playwright auto-waits, and `expect()` retries until it passes.
 - **Each test creates its own data** (unique names), so tests are independent and re-runnable.
 - **Credentials and URL live in `.env`**, not in code.
+=======
+# Orangehrm-playwright-automation
+Automation practise of Orange HRM Demo Website
+>>>>>>> fefdd6889fdf38495d1a7094089572422156d5b7
